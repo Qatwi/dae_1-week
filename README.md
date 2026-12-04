@@ -9,6 +9,9 @@ The project integrates network reconnaissance, vulnerability intelligence source
 It was developed as a practical cybersecurity learning project for authorized network assessments and controlled laboratory environments.
 
 ---
+![image_alt](https://github.com/Qatwi/dae_1-week/blob/main/Screenshot_20261203_201659.png?raw=true)
+
+https://github.com/Qatwi/dae_1-week/blob/main/Screenshot_20261203_201659.png?raw=true
 
 ## 🚀 Features
 
