@@ -27,6 +27,13 @@ https://github.com/Qatwi/dae_1-week/blob/main/Screenshot_20261203_201659.png?raw
 - **Reporting:** Generates structured security findings and CSV exports.
 - **Progress Monitoring:** Provides visual feedback during scanning operations.
 
+
+
+![image_alt](https://github.com/Qatwi/dae_1-week/blob/main/imagen_0.png?raw=true)
+
+
+
+
 ## 🧠 Architecture
 
 NetReaper follows a multi-stage analysis workflow:
